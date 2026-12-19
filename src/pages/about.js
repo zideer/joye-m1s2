@@ -68,7 +68,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册接着上册长：十三岁的于佳宜迎来初一下学期的 ${site.storyCount} 篇新日记。元宵节报到，开学第一天，一封贴着燕子邮票的信落在传达室——去年除夕投进邮筒的那封信，真的比人先到。往后的春天一节一节地来：雨水、春分、清明、谷雨、立夏、小满、芒种、夏至；期中考、读书节、母亲节、最后一个儿童节，一直到期末、休业式和暑假。这个学期，她要学会的第二件事是：挂念不用还，它自己会长。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册接着上册长：十二岁的于佳宜迎来初一下学期的 ${site.storyCount} 篇新日记。元宵节报到，开学第一天，一封贴着燕子邮票的信落在传达室——去年除夕投进邮筒的那封信，真的比人先到。往后的春天一节一节地来：雨水、春分、清明、谷雨、立夏、小满、芒种、夏至；期中考、读书节、母亲节、最后一个儿童节，一直到期末、休业式和暑假。这个学期，她要学会的第二件事是：挂念不用还，它自己会长。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} ${site.semesterCode} · ${site.storyCount} 篇</span>
               <span>${icon('user')} ${site.ageRange}</span>
